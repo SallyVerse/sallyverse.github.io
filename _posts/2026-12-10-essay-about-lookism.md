@@ -1,7 +1,7 @@
 ---
 title: Lookism Essay
 date: 2026-09-13
-categories: [Project, Essays]
+categories: [Projects, Essays]
 tags: [essay, projects]
 description: An essay on lookism
 ---
