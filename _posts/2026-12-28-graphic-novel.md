@@ -1,3 +1,4 @@
+---
 title: Graphic Novel
 date: 2026-12-28
 categories: [Creative Works, Art]
